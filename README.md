@@ -73,4 +73,4 @@ mvn -B -ntp verify
 
 接口覆盖、页面验收与实际执行结果见 [测试验收报告](web/tests/acceptance-report.md)。
 
-分工边界和接口约定见 `WEB_CONTRACTS.md`；原桌面契约见 `CONTRACTS.md`。四个编码子智能体分别负责持久化、后端、网页前端和测试，统筹负责公共接口、装配、审查和发布。
+接口约定见 `WEB_CONTRACTS.md`；原桌面契约见 `CONTRACTS.md`。系统按职责拆分为 `common`（公共模型与服务接口）、`backend`（持久化与核心业务）、`server`（Web 服务与安全装配）以及 `web`（前端页面与测试）四个核心模块，各自独立验证后统一打包发布。
